@@ -1,1 +1,22 @@
-function createMessage(name, age){return `Hello ${name}! You are ${age} years old.`;} function displayMessage(){const name=document.getElementById("name").value;const age=document.getElementById("age").value;document.getElementById("result").textContent=createMessage(name,age);}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Odd or Even using Arrow Function</title>
+</head>
+<body>
+
+    <h2>Odd or Even Checker</h2>
+
+    <label>Enter a Number:</label>
+    <input type="number" id="number">
+
+    <button onclick="checkNumber()">Check</button>
+
+    <h3 id="result"></h3>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
